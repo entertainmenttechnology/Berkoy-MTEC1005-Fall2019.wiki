@@ -23,15 +23,15 @@ This one-credit course introduces students to the field of Physical Computing wh
 ### COURSE GOALS   
 To give students an introduction to:   
 * The physical computing prototyping process.  
-* Basic electricity and electronics principles.  
+* Basic electronics principles.  
 * Building circuits and programming with the Arduino microcontroller platform.   
 * Working with sensors, actuators, and control interfaces.  
 * Breaking down a prototyping process into manageable goals and tasks.        
    
 ### LEARNING OUTCOMES      
-By the ends of the course students will be able to:   
+By the ends of the course students will be able to:     
 * Create basic electronic circuits and identify components.  
-* Program the Arduino microcontroller to respond.    
+* Program the Arduino microcontroller to sense and respond to the physical environment.      
 * Work with digital and analog inputs and outputs, sensors and actuators.    
 * Design and complete a prototype of an interactive physical computing interface.         
   
@@ -65,7 +65,7 @@ By signing up for this class, you are making a **commitment to fully participate
 * As our work is interdependent, it is critical for everyone to be fully present, participating, and engaging in the course. **Please think carefully about whether you can make this semester-long commitment.**              
 * If absent from class, this will impact other students and lab activities. **If you will be late or absent, DM your instructor via Slack ASAP.**          
 * **Absences may be excused in the following cases:** documentation of illness provided by a doctor, religious observance with advanced notice, official school-related activity (with documentation and advanced notice), and on a case-by-case basis for other critical events.         
-* In the case of an absence, check GitHub and **contact a classmate to catch up** on what you missed. Lab work missed will need to be made up outside of class. Contact the instructor if you have additional questions.               
+* In the case of an absence, check GitHub and **contact a classmate to catch up** on what you missed. Contact the instructor if you have additional questions.               
   
 
 ## GRADING   
@@ -74,7 +74,15 @@ Participation: 20%
 Lab Projects: 50%       
 Final Project: 30%      
     
-_All work must be submitted on time, even if you are absent on that class day. Any late assignment will drop one letter grade per class session that it is late._
+Participation will be graded out of 3 points:   
+3 = full participation: fully present, on task, and supportive of classmates throughout the class session.   
+2 = partial participation: late arrival, on task for some of the time.   
+1 = minimal participation: absent from lab for more than 30 minutes, minimally on task.    
+0 = no participation.         
+  
+Lab projects will be graded out of 10 points, based on completion of tasks for each lab. Lab work missed may be made up outside of class for partial credit, with submission of documentation. Any late lab will drop one letter grade per class session that it is late.  
+  
+Final projects will be graded on a standard A-F scale, according to criteria detailed in the final project assignment.  
     
     
 ## ACADEMIC INTEGRITY POLICY
@@ -84,7 +92,11 @@ _Instructor’s note:_ all borrowed text, code, or media used for this course mu
   
 
 ## COURSE ACCOMMODATIONS FOR STUDENTS WITH DISABILITIES    
-In order to receive disability-related academic accommodations students must first be registered with the Center for Student Accessibility. Students who have a documented disability or suspect they may have a disability are invited to set up an appointment with the Center (Phone: 718–260–5143, Atrium 237). If you have already registered with the Center, please provide your professor with the course accommodation form and discuss your specific accommodation with him/her.  
+In order to receive disability-related academic accommodations students must first be registered with the [Center for Student Accessibility](http://www.citytech.cuny.edu/accessibility/). Students who have a documented disability or suspect they may have a disability are invited to set up an appointment with the Center (Phone: 718–260–5143, Atrium 237). If you have already registered with the Center, please provide your professor with the course accommodation form and discuss your specific accommodation with him/her.    
+  
+## A NOTE ON CITY TECH'S COUNSELING CENTER     
+The [Counseling Services Center](http://www.citytech.cuny.edu/counseling/) supports the educational, emotional and career development of City Tech students by providing opportunities for skill development, counseling and referrals that address obstacles to success. The Center’s location is in Namm 108, a few doors past the main elevators on the first floor. The Center has daily walk-in hours, with no appointment needed.  
+ 
 
   
 ## COURSE SCHEDULE / CALENDAR  
@@ -93,46 +105,45 @@ _The schedule and content are subject to change as needed._
 
 **SESSION 1: T 8/27: WHAT IS PHYSICAL COMPUTING?**  
 * Introductions    
-* Connecting physical and digital through interactive systems 
-* Getting started: Principles of Electricity         
+* Connecting physical and digital through interactive systems         
 
 **SESSION 2: T 9/3: ELECTRONICS PRIMER PART 1**     
-* Power: AC/DC and batteries
-* Components 
-* Building a circuit 
-* Identifying resistor values  
-* Using a multimeter 
-* Voltage, current, resistance, and Ohms Law    
+* Electricity and AC/DC 
+* Breaking down a simple circuit  
+* Working with batteries, LEDs, resistors, and wires   
+* Polarity 
+* Circuit schematics    
+* Voltage, current, resistance, and Ohms Law  
   
-**SESSION 3: T 9/10: ELECTRONICS PRIMER PART 2**       
-  * Schematic diagrams 
-  * Potentiometer 
-  * Switch 
-  * Circuits in series and parallel 
-  * Solderless breadboard 
+**SESSION 3: T 9/10: PHYSICAL COMPUTING / MAKING LIGHT**          
+* Overview of Arduino microcontroller and software IDE  
+* Overview of the interactive system: sensors, actuators, voltage control  
+* Inputs/outputs, analogue vs digital pins   
+* Working with a solderless breadboard  
+* Building a circuit, making a light blink  
+* Programming with Arduino: syntax, variables, control structure, operators  
     
-**SESSION 4: T 9/17: PHYSICAL COMPUTING / MAKING LIGHT**     
-  * Overview of Arduino microcontroller and software IDE  
-  * Overview of the interactive system: sensors, actuators, voltage control  
-  * Inputs/outputs, analogue vs digital pins  
-  * Building a circuit, making a light blink  
-  * Programming with Arduino: syntax, variables, control structure, operators  
+**SESSION 4: T 9/17: MAKING MORE LIGHT**     
+* Addressable LEDs: control, pattern, timing 
+* Beyond binary: light with PWM 
 
-**SESSION 5: T 9/24: MAKING MORE LIGHT**   
-  * Addressable LEDs: control, pattern, timing 
-  * Beyond binary: light with PWM 
+**SESSION 5: T 9/24: SENSITIVE INPUT-- DIGITAL SENSORS**   
+* Working with switches: pushbuttons and digital input 
+* State changes 
+* Addressable LEDs continued  
    
 **(NO CLASS 10/1 + 10/8)**
 
-**SESSION 6: T 10/15: SENSITIVE INPUT-- DIGITAL SENSORS**   
-  * Working with pushbuttons and digital input 
-  * State changes 
-  * Addressable LEDs continued
+**SESSION 6: T 10/15: SENSITIVE INPUT-- ANALOGUE SENSORS**   
+* Working with analogue input: potentiometer, LDR, FSR 
+* Reading serial data      
   
-**SESSION 7: T 10/22: SENSITIVE INPUT-- ANALOGUE SENSORS**    
-  * Working with analogue input: potentiometer, LDR, FSR 
-  * Reading serial data    
-  
+**SESSION 7: T 10/22: ELECTRONICS PRIMER PART 2**  
+* Using a multimeter
+* Revisiting Ohms Law  
+* Circuits in series and parallel  
+* DIY switches       
+
 **SESSION 8:T 10/29: MAKING NOISE-- ANALOGUE OUTPUT WITH PIEZO**   
   * PWM revisited for frequency modulation   
   
