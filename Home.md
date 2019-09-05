@@ -3,7 +3,7 @@
 _Welcome to the digital home for MTEC 1005._  
 
 
-[Syllabus for Monday's section](https://github.com/entertainmenttechnology/Berkoy-MTEC1005-Fall2019/wiki/Syllabus-Mondays). 
+[Syllabus for Monday's section](https://github.com/entertainmenttechnology/Berkoy-MTEC1005-Fall2019/wiki/Syllabus-Mondays).   
 [Syllabus for Tuesday's section](https://github.com/entertainmenttechnology/Berkoy-MTEC1005-Fall2019/wiki/Syllabus).         
   
 This is also the spot for labs, class notes, resources, and more. Stay tuned....
