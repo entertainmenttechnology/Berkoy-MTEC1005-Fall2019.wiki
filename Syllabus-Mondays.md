@@ -127,7 +127,7 @@ _The schedule and content are subject to change as needed._
 * Addressable LEDs: control, pattern, timing 
 * Beyond binary: light with PWM   
   
-**(NO CLASS 10/30)**
+**(NO CLASS 9/30)**
 
 **SESSION 5: M 10/7: SENSITIVE INPUT-- DIGITAL SENSORS**   
 * Working with switches: pushbuttons and digital input 
