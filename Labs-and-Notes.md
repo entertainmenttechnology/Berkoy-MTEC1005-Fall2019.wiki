@@ -1,3 +1,43 @@
-SESSION 2   
+## SESSION 2   
   
+### WHAT IS PHYSICAL COMPUTING?  
+
+First sculpture in the world controlled by a computer?  
+[The Senster (1970) – Edward Ihnatowicz](https://youtu.be/1jDt5unArNk)   
+  
+Student project using Arduino-- an interactive sculpture and simple game:   
+[AuraFlora AFB1 by Frank (2012)](https://youtu.be/6QGpT1OvI_g) 
+
+New interfaces in gaming:  
+[Nintendo Labo](https://youtu.be/P3Bd3HUMkyU) 
+
+Experiments in musical instrument interfaces:  
+[Botanicus Interacticus by Disney](https://youtu.be/EcRSKEIucjk) 
+
+Bringing interactivity to museums:  
+[Local Projects and Cooper Hewitt](https://localprojects.com/work/cooper-hewitt-smithsonian-design-museum) 
+
+Interactive retail:  
+[Dalziel and Pow’s Animated Smart Wall](https://www.bareconductive.com/make/how-to-design-an-interactive-wall/)
+
+Emerging market of electronic-textiles:   
+[Madison Maxey and Loomia](https://finance.yahoo.com/video/e-textile-market-grow-once-151554249.html) 
+
+Exploding market of Internet of Things (IoT):  
+[Best of 2019 CES Smart Home Tech](https://youtu.be/ZnfZYRrysDE) 
+
+Making art-- your prof's projects:  
+[Push the Button (2010)](http://www.berkoy.com/installation#/push-the-button/)(Simple button and reactive projection-mapped A/V.)     
+[One on One (2016)](http://www.berkoy.com/installation#/oneonone-1/)(Evolution of above system, with chair as "button" + computer vision.) 
+
+Does physical computing _always_ involve human-centered interfaces?   
+[Spider Haus Movies by Ken Rinaldo](http://www.kenrinaldo.com/portfolio/spider-haus-movies/)   
+[Cockroach Controlled Robot by Garnet Hertz](https://youtu.be/7mTb7LYj7KE)
+
+So... what is "physical computing”???  
+* Sensing and controlling the physical World through hardware and software.  
+* Connecting electronic and physical media through (mostly) human-centered interactive systems.  
+* Augmenting physical objects and environments with the ability to sense, see, talk, move, generate, connect, and be "smart".       
+   
+### ELECTRONICS PRIMER 
 [LAB: ELECTRONICS PRIMER PART 1](https://www.dropbox.com/s/5psa87bfdmfoocc/Session2_Electronics_Primer.pdf?dl=0)
