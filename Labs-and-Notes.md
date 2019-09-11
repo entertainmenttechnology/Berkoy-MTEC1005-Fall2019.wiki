@@ -40,4 +40,8 @@ So... what is "physical computing”???
 * Augmenting physical objects and environments with the ability to sense, see, talk, move, generate, connect, and be "smart".       
    
 ### ELECTRONICS PRIMER 
-[LAB: ELECTRONICS PRIMER PART 1](https://www.dropbox.com/s/5psa87bfdmfoocc/Session2_Electronics_Primer.pdf?dl=0)
+[LAB: ELECTRONICS PRIMER PART 1](https://www.dropbox.com/s/5psa87bfdmfoocc/Session2_Electronics_Primer.pdf?dl=0) . 
+  
+## SESSION 3    
+    
+[LAB: MAKING LIGHT](https://www.dropbox.com/s/1ta5rc165oxo12i/Session3_Making_Light.pdf?dl=0)
