@@ -44,4 +44,10 @@ So... what is "physical computing”???
   
 ## SESSION 3    
     
-[LAB: MAKING LIGHT](https://www.dropbox.com/s/1ta5rc165oxo12i/Session3_Making_Light.pdf?dl=0)
+[LAB: MAKING LIGHT](https://www.dropbox.com/s/1ta5rc165oxo12i/Session3_Making_Light.pdf?dl=0) 
+
+## SESSION 4 
+
+[LAB: DIGITAL SENSOR](https://www.dropbox.com/s/cz4hyfv85ix2vap/Session4_Digital_Sensor.pdf?dl=0) 
+  
+
