@@ -48,6 +48,6 @@ So... what is "physical computing”???
 
 ## SESSION 4 
 
-[LAB: DIGITAL SENSOR](https://www.dropbox.com/s/cz4hyfv85ix2vap/Session4_Digital_Sensor.pdf?dl=0) 
+[LAB: DIGITAL SENSOR](https://www.dropbox.com/s/qp5d2wicnel9nvn/Session%204_Digital_Sensor_revised.pdf?dl=0) 
   
 
