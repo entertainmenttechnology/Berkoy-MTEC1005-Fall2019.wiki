@@ -57,6 +57,8 @@ _Check out this project example- with same concepts- scaled way up..._
 [Bay Lights]( https://www.vice.com/en_us/article/vvzk93/go-behind-the-scenes-of-leo-villareals-monumental-light-sculpture-ithe-bay-lightsi_) by [Leo Villareal](http://villareal.net/) with design studio [Parallel Development](http://www.parallel.nyc).     
 [Recommended: interview on Bay Lights project work flow]( https://medium.com/s/workflow/leo-villareal-lighting-it-up-5924685e4ef5).   
   
-(Lab Continued from Session 4)   
+(Lab Continued from Session 4)     
   
+## SESSION 6
 
+[LAB: ANALOG INPUT AND OUTPUT](https://www.dropbox.com/s/4zeo4bmuw5ik9y7/Session%206_Analogue.pdf?dl=0)
