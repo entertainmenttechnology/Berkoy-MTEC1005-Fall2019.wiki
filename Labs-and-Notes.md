@@ -61,4 +61,8 @@ _Check out this project example- with same concepts- scaled way up..._
   
 ## SESSION 6
 
-[LAB: ANALOG INPUT AND OUTPUT](https://www.dropbox.com/s/4zeo4bmuw5ik9y7/Session%206_Analogue.pdf?dl=0)
+[LAB: ANALOG INPUT AND OUTPUT](https://www.dropbox.com/s/4zeo4bmuw5ik9y7/Session%206_Analogue.pdf?dl=0)   
+  
+## SESSION 7   
+  
+[LAB: PIEZO OUTPUT WITH PWM](https://www.dropbox.com/s/aliub68amxh7oyl/Session%207%20_%20Piezo.pdf?dl=0)
