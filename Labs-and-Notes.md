@@ -65,4 +65,8 @@ _Check out this project example- with same concepts- scaled way up..._
   
 ## SESSION 7   
   
-[LAB: PIEZO OUTPUT WITH PWM](https://www.dropbox.com/s/aliub68amxh7oyl/Session%207%20_%20Piezo.pdf?dl=0)
+[LAB: PIEZO OUTPUT WITH PWM](https://www.dropbox.com/s/aliub68amxh7oyl/Session%207%20_%20Piezo.pdf?dl=0)  
+  
+## SESSION 8   
+  
+[LAB: SERVO MOTOR CONTROL](https://www.dropbox.com/s/bez5msq4g9dyefi/Session%208%20_%20Servo.pdf?dl=0)
