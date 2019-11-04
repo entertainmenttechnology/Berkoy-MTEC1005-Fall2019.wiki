@@ -136,23 +136,23 @@ _The schedule and content are subject to change as needed._
 
 **SESSION 6: T 10/15: SENSITIVE INPUT-- ANALOGUE SENSORS**   
 * Working with analogue input: potentiometer, LDR, FSR 
-* Reading serial data      
-  
-**SESSION 7: T 10/22: ELECTRONICS PRIMER PART 2**  
-* Using a multimeter
-* Revisiting Ohms Law  
-* Circuits in series and parallel  
-* DIY switches       
+* Reading serial data        
 
-**SESSION 8:T 10/29: MAKING NOISE-- ANALOGUE OUTPUT WITH PIEZO**   
+**SESSION 7: T 10/22: MAKING NOISE-- ANALOGUE OUTPUT WITH PIEZO**   
   * PWM revisited for frequency modulation   
   
-**SESSION 9: T 11/5: MAKING MOVEMENT**   
+**SESSION 8: T 10/29: MAKING MOVEMENT**   
   * Working with motors 
   * Working with Arduino libraries       
   
-**SESSION 10: T 11/12: MAKING MOVEMENT PART 2**   
-  * Working with motors part 2 
+**SESSION 9: T 11/5: MAKING MOVEMENT PART 2**   
+  * Working with motors part 2   
+  
+**SESSION 10: T 11/12: ELECTRONICS PRIMER PART 2**  
+* Using a multimeter
+* Revisiting Ohms Law  
+* Circuits in series and parallel  
+* DIY switches     
   
 **SESSION 11: T 11/19: SPECIAL TOPIC TBD / WORK ON FINAL PROJECTS**     
   
