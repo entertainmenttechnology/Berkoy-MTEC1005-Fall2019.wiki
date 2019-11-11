@@ -73,4 +73,8 @@ _Check out this project example- with same concepts- scaled way up..._
   
 ## SESSION 9   
   
-[LAB: SERVO MOTOR CONTROL CONTINUED](https://www.dropbox.com/s/w9pqfv8v2979z4q/Session%209%20_%20Motor%20Continued.pdf?dl=0)
+[LAB: SERVO MOTOR CONTROL CONTINUED](https://www.dropbox.com/s/w9pqfv8v2979z4q/Session%209%20_%20Motor%20Continued.pdf?dl=0)   
+  
+## SESSION 10   
+  
+[LAB: ELECTRONICS PRIMER PART 2](https://www.dropbox.com/s/tv82jzdewf6dxii/Session10_Electronics_Primer_part2.pdf?dl=0) 
