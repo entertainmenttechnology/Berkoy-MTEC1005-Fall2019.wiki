@@ -77,4 +77,8 @@ _Check out this project example- with same concepts- scaled way up..._
   
 ## SESSION 10   
   
-[LAB: ELECTRONICS PRIMER PART 2](https://www.dropbox.com/s/tv82jzdewf6dxii/Session10_Electronics_Primer_part2.pdf?dl=0) 
+[LAB: ELECTRONICS PRIMER PART 2](https://www.dropbox.com/s/tv82jzdewf6dxii/Session10_Electronics_Primer_part2.pdf?dl=0)   
+  
+## SESSION 11   
+  
+[LAB: FINAL PROJECTS: BRAINSTORMING](https://www.dropbox.com/s/x68lt63ckkhz4kq/11_Final_Project_Intro.pdf?dl=0) 
