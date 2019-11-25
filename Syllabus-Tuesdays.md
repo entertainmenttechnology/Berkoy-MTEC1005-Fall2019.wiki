@@ -151,16 +151,15 @@ _The schedule and content are subject to change as needed._
 **SESSION 10: T 11/12: ELECTRONICS PRIMER PART 2**  
 * Using a multimeter
 * Revisiting Ohms Law  
-* Circuits in series and parallel  
-* DIY switches     
+* Circuits in series and parallel     
   
-**SESSION 11: T 11/19: SPECIAL TOPIC TBD / WORK ON FINAL PROJECTS**     
+**SESSION 11: T 11/19: WORK ON FINAL PROJECTS: Brainstorming + Ideation**     
   
-**SESSION 12: T 11/26: SOLDERING WORKSHOP / WORK ON FINAL PROJECTS**   
+**SESSION 12: T 11/26: WORK ON FINAL PROJECTS: System Prototyping**   
 
-**SESSION 13: T 12/3: SPECIAL TOPIC TBD / WORK ON FINAL PROJECTS**   
+**SESSION 13: T 12/3: WORK ON FINAL PROJECTS: Soldering Workshop + Lo-fi Fabrication**   
 
-**SESSION 14: T 12/10: WORK ON FINAL PROJECTS**     
+**SESSION 14: T 12/10: WORK ON FINAL PROJECTS: Playtesting + Iteration**     
 
 **SESSION 15: T 12/17: FINAL PROJECT PRESENTATIONS**   
 
