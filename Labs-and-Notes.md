@@ -86,4 +86,7 @@ _Check out this project example- with same concepts- scaled way up..._
 Troubleshooting to watch out for:    
 * Use of Piezo tone() function interferes with PWM pins 3 + 11.
 * Use of Servo library interferes with PWM pins 9 + 10.   
-* Use of Serial communication interferes with pins 0 + 1.
+* Use of Serial communication interferes with pins 0 + 1.  
+  
+[Soldering Basics](https://youtu.be/QKbJxytERvg)   
+[Soldering Wires](https://youtu.be/Z6ptUhRV3hM)
