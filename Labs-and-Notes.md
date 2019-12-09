@@ -81,7 +81,7 @@ _Check out this project example- with same concepts- scaled way up..._
   
 ## SESSION 11-15   
   
-[LAB: FINAL PROJECTS](https://www.dropbox.com/s/jo63dm80rk5kphl/11_Final_Project_Intro_c.pdf?dl=0)    
+[LAB: FINAL PROJECTS](https://www.dropbox.com/s/k6vewxs024ar9un/11_Final_Project_Intro_d.pdf?dl=0)    
  
 Troubleshooting to watch out for:    
 * Use of Piezo tone() function interferes with PWM pins 3 + 11.
