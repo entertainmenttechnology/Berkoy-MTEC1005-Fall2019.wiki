@@ -40,15 +40,15 @@ So... what is "physical computing”???
 * Augmenting physical objects and environments with the ability to sense, see, talk, move, generate, connect, and be "smart".       
    
 ### ELECTRONICS PRIMER 
-[LAB: ELECTRONICS PRIMER PART 1](https://www.dropbox.com/s/5psa87bfdmfoocc/Session2_Electronics_Primer.pdf?dl=0) . 
+[LAB: ELECTRONICS PRIMER PART 1](https://www.dropbox.com/s/6hfu9zz9emu25h6/Session2_Electronics_Primer.pdf?dl=0) . 
   
 ## SESSION 3    
     
-[LAB: MAKING LIGHT](https://www.dropbox.com/s/1ta5rc165oxo12i/Session3_Making_Light.pdf?dl=0) 
+[LAB: MAKING LIGHT](https://www.dropbox.com/s/wuwf0wckybpin5o/Session3_Making_Light.pdf?dl=0) 
 
 ## SESSION 4 
 
-[LAB: DIGITAL SENSOR](https://www.dropbox.com/s/qp5d2wicnel9nvn/Session%204_Digital_Sensor_revised.pdf?dl=0)   
+[LAB: DIGITAL SENSOR](https://www.dropbox.com/s/h5xw45zl9m3doe8/Session4_Digital_Sensor.pdf?dl=0)   
   
 ## SESSION 5   
   
@@ -61,27 +61,27 @@ _Check out this project example- with same concepts- scaled way up..._
   
 ## SESSION 6
 
-[LAB: ANALOG INPUT AND OUTPUT](https://www.dropbox.com/s/4zeo4bmuw5ik9y7/Session%206_Analogue.pdf?dl=0)   
+[LAB: ANALOG INPUT AND OUTPUT](https://www.dropbox.com/s/q4vgs5kox0hpzbh/Session6_Analogue.pdf?dl=0)   
   
 ## SESSION 7   
   
-[LAB: PIEZO OUTPUT WITH PWM](https://www.dropbox.com/s/aliub68amxh7oyl/Session%207%20_%20Piezo.pdf?dl=0)  
+[LAB: PIEZO OUTPUT WITH PWM](https://www.dropbox.com/s/f6komnmavuz7evj/Session7_%20Piezo.pdf?dl=0)  
   
 ## SESSION 8   
   
-[LAB: SERVO MOTOR CONTROL](https://www.dropbox.com/s/bez5msq4g9dyefi/Session%208%20_%20Servo.pdf?dl=0)   
+[LAB: SERVO MOTOR CONTROL](https://www.dropbox.com/s/eexvoa3z66ixj2w/Session8_%20Servo.pdf?dl=0)   
   
 ## SESSION 9   
   
-[LAB: SERVO MOTOR CONTROL CONTINUED](https://www.dropbox.com/s/w9pqfv8v2979z4q/Session%209%20_%20Motor%20Continued.pdf?dl=0)   
+[LAB: SERVO MOTOR CONTROL CONTINUED](https://www.dropbox.com/s/6m8xunbdxhtoa2k/Session9_Motor_Continued.pdf?dl=0)   
   
 ## SESSION 10   
   
-[LAB: ELECTRONICS PRIMER PART 2](https://www.dropbox.com/s/tv82jzdewf6dxii/Session10_Electronics_Primer_part2.pdf?dl=0)   
+[LAB: ELECTRONICS PRIMER PART 2](https://www.dropbox.com/s/raqz2tafkfdwtyu/Session10_Electronics_Primer2.pdf?dl=0)   
   
 ## SESSION 11-15   
   
-[LAB: FINAL PROJECTS](https://www.dropbox.com/s/k6vewxs024ar9un/11_Final_Project_Intro_d.pdf?dl=0)    
+[LAB: FINAL PROJECTS](https://www.dropbox.com/s/nkczdl8ptcbol8c/Session11-14_Final_Project_Intro.pdf?dl=0)    
  
 Troubleshooting to watch out for:    
 * Use of Piezo tone() function interferes with PWM pins 3 + 11.
